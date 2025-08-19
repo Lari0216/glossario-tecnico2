@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Glossário HTML, CSS e JavaScript</title>
+</head>
+<body>
+    <header>
+        <div class="topo">
+
+        <div class="menu">
+
+        </div>
+            <nav class="informacoes-cabecalho">
+                <ul>
+                <li> <a href="index.html">Início</a> </li>
+                <li> <a href="pg2.html">HTML</a> </li>
+                <li> <a href="pg3.html">CSS</a> </li>
+                <li> <a href="pg4.html">JavaScript</a> </li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+    <div class="cabecalho-1">
+        <div class="title">
+             <h1 class="texto-title">Glossário</h1>
+             <h4>HTML, CSS e JavaScript</h4>
+        </div>
+    </div>
+
+    
+    <div class="introducao-container">
+        <div class="accordion-item">
+            <button class="accordion-header t">O que é HTML?</button>
+            <div class="accordion-content">
+                <p>O HTML é uma linguagem de marcação padrão usada para a criação de páginas web. Sua principal função é estruturar o conteúdo de um site, especificando a forma como textos, imagens, vídeos e outros elementos serão mostrados no navegador. Diferente das linguagens de programação, o HTML não executa instruções, mas organiza o conteúdo por meio de tags.</p>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-header">O que é CSS?</button>
+            <div class="accordion-content">
+            <p>Enquanto o HTML estrutura o conteúdo de uma página, o CSS determina a estética de como esse conteúdo será apresentado, especificando aspectos como fontes, cores de fundo, estilo do texto, cores dos links, margens e o posicionamento dos elementos na página.</p>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-header y">O que é JavaScript</button>
+            <div class="accordion-content l">
+            <p>JavaScript é uma linguagem de programação usada para tornar as páginas web interativas e dinâmicas. Ela permite que as páginas respondam às ações do usuário, como cliques e preenchimento de formulários, atualizando o conteúdo sem a necessidade de recarregar a página.</p>
+            </div>
+        </div>
+        </div>
+ 
+        </section>
+
+            <script>
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const accordionContent = header.nextElementSibling;
+                accordionContent.classList.toggle('active');
+            });
+        });
+    </script>
+    
+    
+    <footer>&copy; Site desenvolvido por Larissa Amorim Kussler, com fins educativos.
+Todos os direitos reservados. &copy;</footer>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  font-family: 'Courier New', Courier, monospace;
+  color: white;
+  background-image: linear-gradient(to right, #0d2969, #293453);
+}
+
+footer{
+    text-align: center;
+    margin-top: 15%;
+    color: rgba(255, 255, 255, 0.822);
+}
+
+.title{
+  text-align: center;
+  margin-top: 5%;
+  padding: 200px;
+  text-transform: uppercase;
+  font-size: 300%;
+  margin-top: 55px;
+}
+
+p{
+  text-transform: lowercase;
+  font-size: 12px;
+}
+
+h1:hover{
+  font-size: 150px;
+  color: #ffcc00;
+  transition: color 0.7s ease, font-size 0.7s ease;
+}
+
+header{
+  padding: 20px;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 2px solid white;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+  
+.topo{
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  }
+  
+.menu ul{
+  list-style: none;
+  display: inline;
+  border-left: solid 1px white;
+  padding: 0 5px;
+  text-decoration: none;
+  color: white;
+  text-transform: uppercase;
+  }
+  
+.informacoes-cabecalho ul{
+  list-style: none;
+  }
+  
+.informacoes-cabecalho li{
+  display: inline;
+  padding: 0 10px;
+}
+
+.informacoes-cabecalho li:first-child {
+  border-left: none;
+}
+
+.informacoes-cabecalho li a {
+  text-decoration: none;
+  color: white;
+  text-transform: uppercase;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 18px;
+  position: relative; 
+  padding: 5px 0; /* espaço linhas */
+  transition: color 0.3s ease; /* transição cor */
+}
+
+.informacoes-cabecalho li a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0; 
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+
+.informacoes-cabecalho li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0; /* distância abaixo do texto */
+  width: 0;
+  height: 2px;
+  background: white; 
+  transition: width 0.3s ease;
+}
+
+.informacoes-cabecalho li a:hover {
+  color: #ffcc00; /* cor do texto no hover */
+}
+
+.informacoes-cabecalho li a:hover::before,
+.informacoes-cabecalho li a:hover::after {
+  width: 100%; /* animação das linhas */
+}
+/* Linha Canto */
+::-webkit-scrollbar {
+  width: 8px;
+}
+/* Muda Cor  */
+::selection {
+    background-color: #ffcc00;
+    color: #fff;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #4671ac;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #242b3f ;
+}
+
+  
+
